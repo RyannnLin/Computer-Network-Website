@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 340" fill="none">
+<defs>
+ <pattern id="grid" width="76" height="32" patternUnits="userSpaceOnUse">
+  <path d="M0 0L76 32M0 32L76 0" stroke="#648cd7" stroke-width=".55" opacity=".46"/>
+ </pattern>
+ <pattern id="dots" width="13" height="6.5" patternUnits="userSpaceOnUse">
+  <circle r=".8" cx="2" cy="2" fill="white"/><circle r=".8" cx="8.5" cy="5.25" fill="white"/>
+ </pattern>
+ <linearGradient id="h">
+  <stop stop-color="#fff" stop-opacity="0"/><stop offset=".46" stop-color="#fff" stop-opacity=".93"/><stop offset="1" stop-color="#fff"/>
+ </linearGradient>
+ <mask id="fade"><path fill="url(#h)" d="M0 0h760v340H0z"/></mask>
+ <linearGradient id="side">
+  <stop stop-color="#699ffb"/><stop offset=".02" stop-color="#d4faff"/><stop offset=".055" stop-color="#9bbcfa"/>
+  <stop offset=".28" stop-color="#577df3"/><stop offset=".43" stop-color="#6ac7ff"/><stop offset=".48" stop-color="#a5dfff"/>
+  <stop offset=".5" stop-color="white"/><stop offset=".515" stop-color="#6bb3ff"/><stop offset=".56" stop-color="#3467dd"/>
+  <stop offset=".74" stop-color="#83b3ff"/><stop offset=".93" stop-color="#d8f7ff"/><stop offset=".98" stop-color="white"/><stop offset="1" stop-color="#6490fa"/>
+ </linearGradient>
+ <linearGradient id="sheet" x2=".84" y2=".6">
+  <stop stop-color="#e5ecff"/><stop offset=".28" stop-color="#bcd8ff" stop-opacity=".84"/><stop offset=".45" stop-color="#fff" stop-opacity=".82"/>
+  <stop offset=".65" stop-color="#a8d3ff" stop-opacity=".32"/><stop offset=".93" stop-color="#91e7ff" stop-opacity=".81"/><stop offset="1" stop-color="#fdfdff"/>
+ </linearGradient>
+ <linearGradient id="surface" x1=".1" y1=".35" x2=".9" y2=".7">
+  <stop stop-color="#e4fbff"/><stop offset=".31" stop-color="#fff" stop-opacity=".8"/><stop offset=".42" stop-color="#effbff" stop-opacity=".34"/>
+  <stop offset=".75" stop-color="#afd0ff" stop-opacity=".5"/><stop offset=".93" stop-color="#e3eaff"/>
+ </linearGradient>
+ <linearGradient id="rim">
+  <stop stop-color="#fff"/><stop offset=".25" stop-color="#508afb"/><stop offset=".42" stop-color="#bbfcff"/><stop offset=".5" stop-color="white"/>
+  <stop offset=".6" stop-color="#efffff"/><stop offset="1" stop-color="#1674fa"/>
+ </linearGradient>
+ <filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="sm" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+ <path id="rhomb" d="M-157 -6L-16 -65 Q0 -71 16 -65L157 -6Q171 0 157 6L16 65Q0 71 -16 65L-157 6Q-171 0 -157 -6Z"/>
+ <g id="tile">
+  <use xlink:href="#rhomb" transform="translate(0 13)" fill="#2861ea" opacity=".58" filter="url(#sm)"/>
+  <use xlink:href="#rhomb" transform="translate(0 10)" fill="#478aff" opacity=".5" stroke="#315cff" stroke-width="1.2"/>
+  <path d="M-164 0v10q0 3 7 6l141 59q16 6 32 0l141-59q7-3 7-6V0L0 46z" fill="url(#side)" stroke="url(#rim)" stroke-width="1"/>
+  <path d="M-164 6q0 3 7 6l141 59q16 6 32 0l141-59q7-3 7-6" stroke="white" opacity=".67"/>
+  <use xlink:href="#rhomb" fill="url(#sheet)" stroke="white" stroke-width="2"/>
+  <use xlink:href="#rhomb" transform="scale(.973)" stroke="url(#rim)" stroke-width="1.1"/>
+  <use xlink:href="#rhomb" transform="scale(.925)" fill="url(#dots)" opacity=".55"/>
+  <path d="M-143 12L-54 49M56 48L122 20" stroke="white" stroke-width="1.7"/>
+ </g>
+ <g id="node">
+  <circle r="8" fill="#5387ff" opacity=".6" filter="url(#sm)"/><circle r="4.4" fill="white"/><circle r="2.9" fill="#457bfc"/>
+ </g>
+ <g id="hub">
+  <path d="M-12 0L0 5 12 0 0 -5Z" fill="#6f9fff" stroke="white"/>
+  <path d="M-12 0v-5L0 0l12-5v5L0 5Z" fill="#508cff"/><path d="M-12 -5L0 0 12 -5 0 -10Z" fill="#eaf8ff" stroke="white"/>
+ </g>
+</defs>
+<g mask="url(#fade)">
+ <path fill="url(#grid)" opacity=".5" d="M0 0h760v340H0z"/>
+ <g stroke="#779af1" stroke-width="1" stroke-linejoin="round">
+  <path d="M47 256l145-61v-54l176-74M155 365l152-64v-39l120-51M0 27l204 86 64-27L431 155M537 128l181-76v-90M574 221l116 49v56l70 30M588 166l117-49 95 40M547 257l62 26v78"/>
+  <path stroke="white" stroke-width="1.6" d="M0 296l244-103 123 52 95-40M583 200l119-50 114 48M563 98l90-38v-86M123 -5l238 100M615 174l175 74"/>
+  <path stroke-dasharray="3 4" d="M0 170l223 94 120-51V57l67-28V-15M705 320V80L464 181v167M760 13L427 153 152 37M600 228l212 89M98 359l184-78V21"/>
+ </g>
+ <use xlink:href="#hub" x="192" y="141"/><use xlink:href="#hub" x="690" y="270"/><use xlink:href="#hub" x="705" y="117"/><use xlink:href="#hub" x="307" y="301"/>
+ <use xlink:href="#node" x="268" y="86"/><use xlink:href="#node" x="192" y="195"/><use xlink:href="#node" x="244" y="193"/>
+ <use xlink:href="#node" x="343" y="57"/><use xlink:href="#node" x="307" y="262"/><use xlink:href="#node" x="653" y="60"/>
+ <use xlink:href="#node" x="702" y="150"/><use xlink:href="#node" x="609" y="283"/><use xlink:href="#node" x="746" y="229"/>
+</g>
+<g transform="translate(470 94)">
+ <use xlink:href="#rhomb" fill="#185cfc" transform="translate(0 175)" filter="url(#blur)" opacity=".48"/>
+ <use xlink:href="#tile" y="140"/>
+ <use xlink:href="#tile" y="105"/>
+ <use xlink:href="#tile" y="70"/>
+ <use xlink:href="#tile" y="35"/>
+ <use xlink:href="#tile"/>
+ <use xlink:href="#rhomb" fill="url(#surface)" stroke="white" stroke-width="2"/>
+ <use xlink:href="#rhomb" fill="url(#grid)" transform="scale(.91)" opacity=".48"/>
+ <use xlink:href="#rhomb" stroke="#fff" transform="scale(.92)" opacity=".8"/>
+ <use xlink:href="#rhomb" fill="url(#dots)" transform="scale(.83)" opacity=".65"/>
+ <path d="M-125 15L-55 45M66 40L124 15" stroke="white" stroke-width="2.2"/>
+</g>
+</svg>
